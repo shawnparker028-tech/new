@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Renewal Confirmation</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f9fafb;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e0e0e0;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            max-width: 140px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #34495e;
+            font-weight: 600;
+        }
+
+        .content {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .highlight {
+            font-size: 16px;
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 16px;
+        }
+
+        table th,
+        table td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background-color: #f3f3f3;
+            color: #7f8c8d;
+        }
+
+        .note {
+            background-color: #fef9e6;
+            padding: 15px;
+            border-left: 5px solid #f39c12;
+            margin: 20px 0;
+            font-size: 15px;
+            color: #5f5f5f;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #888;
+            margin-top: 25px;
+        }
+
+        .footer a {
+            color: #3498db;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header><img src="data:image/png;base64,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" alt="Geek Squad Logo" class="logo" style="width: 191px;">
+            <h1>Subscription Renewal Confirmation</h1>
+        </header>
+        <div class="content">
+            <p>Dear, Customer</p>
+            <p>We&apos;re pleased to inform you that your subscription has been successfully renewed. Thank you for choosing our services!</p>
+            <p>A total of <strong>$488.00</strong> has been processed for this renewal.</p>
+            <h3>Billing Details</h3>
+            <p><strong>Invoice Number:&nbsp;</strong> {{randNumber}}<br><strong>Transaction ID:&nbsp;</strong> {{num_digits}}<br><strong>Renewal Date:&nbsp;</strong> {{date_today}}</p>
+            <p style="text-align: center;"><strong>Support Contact: +1 (808) 478-5698</strong></p>
+            <h3>Subscription Details</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Service</th>
+                        <th>Duration</th>
+                        <th>Payment Method</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Individual Plan</td>
+                        <td>Advanced Web Protection</td>
+                        <td>2 Years</td>
+                        <td>Automatic Renewal</td>
+                        <td>$488.00</td>
+                        <td>Successful</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="note">
+                <p><strong>Important Notes:</strong></p>
+                <ul>
+                    <li>Your subscription will renew every 24 months unless canceled before the next billing date.</li>
+                    <li>It may take up to 48 hours for the charge to reflect on your statement.</li>
+                    <li>If you wish to cancel within 24 hours, a full refund is available. Please contact our support team for assistance.</li>
+                </ul>
+            </div>
+            <p>For any questions or assistance, feel free to reach out to our customer support team.</p>
+            <p style="text-align: center; font-weight: bold; color: #333;">Support: <strong>+1 (808) 478-5698</strong></p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 Geek Squad. All rights reserved.</p>
+            <p>This is an automated notification. Please do not reply.</p>
+            <p><a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
